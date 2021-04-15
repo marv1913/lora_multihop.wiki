@@ -38,3 +38,5 @@ Die Route Reply Nachricht geht als Broadcast an alle Knoten im Empfangsbereich.
 |  0001  |   6  |  4  |     true   | test |
 
 The message will be forwarded until the ttl is 0. So each node should receive the message at least once. If a node already has processed the subscribe message once, the same message will be ignored for a short time to prevent cycles.
+
+After a new peerId was registered to the network, each node is able to connect to the new node using the peerId.
