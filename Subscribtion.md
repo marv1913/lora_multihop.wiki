@@ -19,7 +19,7 @@ Die Route Reply Nachricht geht als Broadcast an alle Knoten im Empfangsbereich.
 
 ### example: node 1 is subscribing for the network with the peerId ``test``:
 
-![](https://github.com/s0540636/Protokoll/blob/main/network_topology.jpeg)
+![](https://github.com/marv1913/lora_multihop/blob/master/diagrams/subscribing_process.png)
 
 1. node-1 is sending the following header as broadcast message
 
