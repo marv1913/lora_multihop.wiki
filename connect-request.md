@@ -1,4 +1,4 @@
-This header is used to send a connect reqeust to a target peer. The sender uses this header to ask the receiver whether he is ready to establish a connection.
+This header is used to send a connect request to a target peer. The sender uses this header to ask the receiver whether he is ready to establish a connection.
 
 ## header format (flag=7)
 |        |      |   |        |         |             |            |       |
